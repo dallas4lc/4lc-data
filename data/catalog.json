@@ -102,7 +102,7 @@
   {
     "id": "zoom",
     "name": "Zoom",
-    "category": "Remote",
+    "category": "Meeting",
     "description": "Họp trực tuyến",
     "short": "Zm",
     "color": "#0B5CFF",
