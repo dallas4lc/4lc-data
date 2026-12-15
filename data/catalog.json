@@ -35,6 +35,117 @@
     "popular": false
   },
   {
+    "id": "brave",
+    "name": "Brave",
+    "category": "Browsers",
+    "description": "Trình duyệt chặn quảng cáo, bảo mật",
+    "short": "Br",
+    "color": "#FB542B",
+    "downloadUrl": "https://github.com/brave/brave-browser/releases/latest/download/BraveBrowserStandaloneSetup.exe",
+    "homepage": "https://brave.com/download/",
+    "wingetId": "Brave.Brave",
+    "popular": false
+  },
+  {
+    "id": "zalo",
+    "name": "Zalo PC",
+    "category": "Social & Messaging",
+    "description": "Nhắn tin, gọi điện, gửi tài liệu",
+    "short": "Za",
+    "color": "#0068FF",
+    "homepage": "https://zalo.me/pc",
+    "wingetId": "VNGCorp.Zalo",
+    "popular": true
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "category": "Social & Messaging",
+    "description": "Nhắn tin, nhóm, kênh thông tin",
+    "short": "Tg",
+    "color": "#229ED9",
+    "homepage": "https://desktop.telegram.org/",
+    "wingetId": "Telegram.TelegramDesktop",
+    "popular": false
+  },
+  {
+    "id": "whatsapp",
+    "name": "WhatsApp",
+    "category": "Social & Messaging",
+    "description": "Nhắn tin, gọi điện quốc tế",
+    "short": "WA",
+    "color": "#25D366",
+    "homepage": "https://www.whatsapp.com/download",
+    "popular": false
+  },
+  {
+    "id": "viber",
+    "name": "Viber",
+    "category": "Social & Messaging",
+    "description": "Nhắn tin, gọi điện",
+    "short": "Vi",
+    "color": "#7360F2",
+    "homepage": "https://www.viber.com/en/download/",
+    "wingetId": "Rakuten.Viber",
+    "popular": false
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "category": "Social & Messaging",
+    "description": "Cộng đồng, chat, voice",
+    "short": "Dc",
+    "color": "#5865F2",
+    "homepage": "https://discord.com/download",
+    "wingetId": "Discord.Discord",
+    "popular": false
+  },
+  {
+    "id": "wechat",
+    "name": "WeChat",
+    "category": "Social & Messaging",
+    "description": "Nhắn tin, giao tiếp với đối tác Trung Quốc",
+    "short": "WC",
+    "color": "#07C160",
+    "downloadUrl": "https://dldir1v6.qq.com/weixin/Windows/WeChatSetup.exe",
+    "homepage": "https://www.wechat.com/",
+    "wingetId": "Tencent.WeChat",
+    "popular": false
+  },
+  {
+    "id": "line",
+    "name": "LINE",
+    "category": "Social & Messaging",
+    "description": "Nhắn tin, gọi điện",
+    "short": "LN",
+    "color": "#06C755",
+    "homepage": "https://line.me/en/download",
+    "popular": false
+  },
+  {
+    "id": "signal",
+    "name": "Signal",
+    "category": "Social & Messaging",
+    "description": "Nhắn tin bảo mật",
+    "short": "Si",
+    "color": "#3A76F0",
+    "homepage": "https://signal.org/download/windows/",
+    "wingetId": "OpenWhisperSystems.Signal",
+    "popular": false
+  },
+  {
+    "id": "kakaotalk",
+    "name": "KakaoTalk",
+    "category": "Social & Messaging",
+    "description": "Giao tiếp với đối tác Hàn Quốc",
+    "short": "KT",
+    "color": "#F2C800",
+    "downloadUrl": "https://app-pc.kakaocdn.net/talk/win32/x64/KakaoTalk_Setup.exe",
+    "homepage": "https://www.kakaocorp.com/page/service/service/KakaoTalk",
+    "wingetId": "Kakao.KakaoTalk",
+    "popular": false
+  },
+  {
     "id": "m365",
     "name": "Microsoft 365",
     "category": "Social & Messaging",
@@ -87,17 +198,6 @@
     "color": "#7C3AED",
     "homepage": "https://evkeyvn.com/",
     "popular": false
-  },
-  {
-    "id": "zalo",
-    "name": "Zalo PC",
-    "category": "Meeting",
-    "description": "Nhắn tin, gọi điện",
-    "short": "Za",
-    "color": "#0068FF",
-    "homepage": "https://zalo.me/pc",
-    "wingetId": "VNGCorp.Zalo",
-    "popular": true
   },
   {
     "id": "zoom",
