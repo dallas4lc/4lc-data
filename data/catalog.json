@@ -2,7 +2,7 @@
   {
     "id": "chrome",
     "name": "Google Chrome",
-    "category": "Trình duyệt",
+    "category": "Browsers",
     "description": "Trình duyệt web của Google",
     "short": "Ch",
     "color": "#1A73E8",
@@ -14,28 +14,30 @@
   {
     "id": "coccoc",
     "name": "Cốc Cốc",
-    "category": "Trình duyệt",
+    "category": "Browsers",
     "description": "Trình duyệt Việt Nam",
     "short": "CC",
     "color": "#15803D",
     "homepage": "https://coccoc.com/",
-    "wingetId": "CocCoc.CocCoc"
+    "wingetId": "CocCoc.CocCoc",
+    "popular": false
   },
   {
     "id": "firefox",
     "name": "Mozilla Firefox",
-    "category": "Trình duyệt",
+    "category": "Browsers",
     "description": "Trình duyệt mã nguồn mở",
     "short": "Ff",
     "color": "#E66000",
     "downloadUrl": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=vi",
     "homepage": "https://www.mozilla.org/vi/firefox/",
-    "wingetId": "Mozilla.Firefox"
+    "wingetId": "Mozilla.Firefox",
+    "popular": false
   },
   {
     "id": "m365",
     "name": "Microsoft 365",
-    "category": "Văn phòng",
+    "category": "Social & Messaging",
     "description": "Word, Excel, PowerPoint, Outlook",
     "short": "M365",
     "color": "#D83B01",
@@ -47,27 +49,29 @@
   {
     "id": "foxit",
     "name": "Foxit PDF Reader",
-    "category": "Văn phòng",
+    "category": "Social & Messaging",
     "description": "Đọc, ký file PDF",
     "short": "PDF",
     "color": "#EA580C",
     "homepage": "https://www.foxit.com/pdf-reader/",
-    "wingetId": "Foxit.FoxitReader"
+    "wingetId": "Foxit.FoxitReader",
+    "popular": false
   },
   {
     "id": "acrobat",
     "name": "Adobe Acrobat Reader",
-    "category": "Văn phòng",
+    "category": "Social & Messaging",
     "description": "Đọc file PDF của Adobe",
     "short": "Ac",
     "color": "#C81E1E",
     "homepage": "https://get.adobe.com/reader/",
-    "wingetId": "Adobe.Acrobat.Reader.64-bit"
+    "wingetId": "Adobe.Acrobat.Reader.64-bit",
+    "popular": false
   },
   {
     "id": "unikey",
     "name": "UniKey",
-    "category": "Tiếng Việt",
+    "category": "Antivirus",
     "description": "Bộ gõ tiếng Việt",
     "short": "UK",
     "color": "#BE185D",
@@ -77,16 +81,17 @@
   {
     "id": "evkey",
     "name": "EVKey",
-    "category": "Tiếng Việt",
+    "category": "Antivirus",
     "description": "Bộ gõ tiếng Việt, thay thế UniKey",
     "short": "EV",
     "color": "#7C3AED",
-    "homepage": "https://evkeyvn.com/"
+    "homepage": "https://evkeyvn.com/",
+    "popular": false
   },
   {
     "id": "zalo",
     "name": "Zalo PC",
-    "category": "Liên lạc",
+    "category": "Remote",
     "description": "Nhắn tin, gọi điện",
     "short": "Za",
     "color": "#0068FF",
@@ -97,94 +102,103 @@
   {
     "id": "zoom",
     "name": "Zoom",
-    "category": "Liên lạc",
+    "category": "Remote",
     "description": "Họp trực tuyến",
     "short": "Zm",
     "color": "#0B5CFF",
     "downloadUrl": "https://zoom.us/client/latest/ZoomInstallerFull.exe?archType=x64",
     "homepage": "https://zoom.us/download",
-    "wingetId": "Zoom.Zoom"
+    "wingetId": "Zoom.Zoom",
+    "popular": false
   },
   {
     "id": "teams",
     "name": "Microsoft Teams",
-    "category": "Liên lạc",
+    "category": "Remote",
     "description": "Họp, chat nội bộ",
     "short": "T",
     "color": "#5B5FC7",
     "homepage": "https://www.microsoft.com/microsoft-teams/download-app",
-    "wingetId": "Microsoft.Teams"
+    "wingetId": "Microsoft.Teams",
+    "popular": false
   },
   {
     "id": "ultraviewer",
     "name": "UltraViewer",
-    "category": "Hỗ trợ",
+    "category": "Office",
     "description": "Điều khiển máy từ xa",
     "short": "UV",
     "color": "#0284C7",
     "homepage": "https://ultraviewer.net/vi/download.html",
-    "wingetId": "DucFabulous.UltraViewer"
+    "wingetId": "DucFabulous.UltraViewer",
+    "popular": false
   },
   {
     "id": "anydesk",
     "name": "AnyDesk",
-    "category": "Hỗ trợ",
+    "category": "Office",
     "description": "Điều khiển máy từ xa",
     "short": "AD",
     "color": "#DC2626",
     "downloadUrl": "https://download.anydesk.com/AnyDesk.exe",
     "homepage": "https://anydesk.com/vi/downloads/windows",
-    "wingetId": "AnyDesk.AnyDesk"
+    "wingetId": "AnyDesk.AnyDesk",
+    "popular": false
   },
   {
     "id": "teamviewer",
     "name": "TeamViewer",
-    "category": "Hỗ trợ",
+    "category": "Office",
     "description": "Điều khiển máy từ xa",
     "short": "TV",
     "color": "#0E8EE9",
     "downloadUrl": "https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe",
     "homepage": "https://www.teamviewer.com/vi/download/windows/",
-    "wingetId": "TeamViewer.TeamViewer"
+    "wingetId": "TeamViewer.TeamViewer",
+    "popular": false
   },
   {
     "id": "winrar",
     "name": "WinRAR",
-    "category": "Tiện ích",
+    "category": "Engineering",
     "description": "Nén, giải nén file",
     "short": "RAR",
     "color": "#6D28D9",
     "homepage": "https://www.win-rar.com/download.html",
-    "wingetId": "RARLab.WinRAR"
+    "wingetId": "RARLab.WinRAR",
+    "popular": false
   },
   {
     "id": "7zip",
     "name": "7-Zip",
-    "category": "Tiện ích",
+    "category": "Engineering",
     "description": "Nén, giải nén miễn phí",
     "short": "7z",
     "color": "#334155",
     "homepage": "https://www.7-zip.org/download.html",
-    "wingetId": "7zip.7zip"
+    "wingetId": "7zip.7zip",
+    "popular": false
   },
   {
     "id": "notepadpp",
     "name": "Notepad++",
-    "category": "Tiện ích",
+    "category": "Engineering",
     "description": "Soạn thảo văn bản, code",
     "short": "N++",
     "color": "#65A30D",
     "homepage": "https://notepad-plus-plus.org/downloads/",
-    "wingetId": "Notepad++.Notepad++"
+    "wingetId": "Notepad++.Notepad++",
+    "popular": false
   },
   {
     "id": "vlc",
     "name": "VLC media player",
-    "category": "Tiện ích",
+    "category": "Engineering",
     "description": "Xem video, nghe nhạc",
     "short": "VLC",
     "color": "#F97316",
     "homepage": "https://www.videolan.org/vlc/",
-    "wingetId": "VideoLAN.VLC"
+    "wingetId": "VideoLAN.VLC",
+    "popular": false
   }
 ]
