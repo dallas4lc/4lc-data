@@ -1,0 +1,190 @@
+[
+  {
+    "id": "chrome",
+    "name": "Google Chrome",
+    "category": "Trình duyệt",
+    "description": "Trình duyệt web của Google",
+    "short": "Ch",
+    "color": "#1A73E8",
+    "downloadUrl": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
+    "homepage": "https://www.google.com/chrome/",
+    "wingetId": "Google.Chrome",
+    "popular": true
+  },
+  {
+    "id": "coccoc",
+    "name": "Cốc Cốc",
+    "category": "Trình duyệt",
+    "description": "Trình duyệt Việt Nam",
+    "short": "CC",
+    "color": "#15803D",
+    "homepage": "https://coccoc.com/",
+    "wingetId": "CocCoc.CocCoc"
+  },
+  {
+    "id": "firefox",
+    "name": "Mozilla Firefox",
+    "category": "Trình duyệt",
+    "description": "Trình duyệt mã nguồn mở",
+    "short": "Ff",
+    "color": "#E66000",
+    "downloadUrl": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=vi",
+    "homepage": "https://www.mozilla.org/vi/firefox/",
+    "wingetId": "Mozilla.Firefox"
+  },
+  {
+    "id": "m365",
+    "name": "Microsoft 365",
+    "category": "Văn phòng",
+    "description": "Word, Excel, PowerPoint, Outlook",
+    "short": "M365",
+    "color": "#D83B01",
+    "downloadUrl": "https://c2rsetup.officeapps.live.com/c2r/download.aspx?ProductreleaseID=O365ProPlusRetail&platform=x64&language=en-us&version=O16GA",
+    "homepage": "https://www.office.com/",
+    "wingetId": "Microsoft.Office",
+    "popular": true
+  },
+  {
+    "id": "foxit",
+    "name": "Foxit PDF Reader",
+    "category": "Văn phòng",
+    "description": "Đọc, ký file PDF",
+    "short": "PDF",
+    "color": "#EA580C",
+    "homepage": "https://www.foxit.com/pdf-reader/",
+    "wingetId": "Foxit.FoxitReader"
+  },
+  {
+    "id": "acrobat",
+    "name": "Adobe Acrobat Reader",
+    "category": "Văn phòng",
+    "description": "Đọc file PDF của Adobe",
+    "short": "Ac",
+    "color": "#C81E1E",
+    "homepage": "https://get.adobe.com/reader/",
+    "wingetId": "Adobe.Acrobat.Reader.64-bit"
+  },
+  {
+    "id": "unikey",
+    "name": "UniKey",
+    "category": "Tiếng Việt",
+    "description": "Bộ gõ tiếng Việt",
+    "short": "UK",
+    "color": "#BE185D",
+    "homepage": "https://www.unikey.org/download.html",
+    "popular": true
+  },
+  {
+    "id": "evkey",
+    "name": "EVKey",
+    "category": "Tiếng Việt",
+    "description": "Bộ gõ tiếng Việt, thay thế UniKey",
+    "short": "EV",
+    "color": "#7C3AED",
+    "homepage": "https://evkeyvn.com/"
+  },
+  {
+    "id": "zalo",
+    "name": "Zalo PC",
+    "category": "Liên lạc",
+    "description": "Nhắn tin, gọi điện",
+    "short": "Za",
+    "color": "#0068FF",
+    "homepage": "https://zalo.me/pc",
+    "wingetId": "VNGCorp.Zalo",
+    "popular": true
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "category": "Liên lạc",
+    "description": "Họp trực tuyến",
+    "short": "Zm",
+    "color": "#0B5CFF",
+    "downloadUrl": "https://zoom.us/client/latest/ZoomInstallerFull.exe?archType=x64",
+    "homepage": "https://zoom.us/download",
+    "wingetId": "Zoom.Zoom"
+  },
+  {
+    "id": "teams",
+    "name": "Microsoft Teams",
+    "category": "Liên lạc",
+    "description": "Họp, chat nội bộ",
+    "short": "T",
+    "color": "#5B5FC7",
+    "homepage": "https://www.microsoft.com/microsoft-teams/download-app",
+    "wingetId": "Microsoft.Teams"
+  },
+  {
+    "id": "ultraviewer",
+    "name": "UltraViewer",
+    "category": "Hỗ trợ",
+    "description": "Điều khiển máy từ xa",
+    "short": "UV",
+    "color": "#0284C7",
+    "homepage": "https://ultraviewer.net/vi/download.html",
+    "wingetId": "DucFabulous.UltraViewer"
+  },
+  {
+    "id": "anydesk",
+    "name": "AnyDesk",
+    "category": "Hỗ trợ",
+    "description": "Điều khiển máy từ xa",
+    "short": "AD",
+    "color": "#DC2626",
+    "downloadUrl": "https://download.anydesk.com/AnyDesk.exe",
+    "homepage": "https://anydesk.com/vi/downloads/windows",
+    "wingetId": "AnyDesk.AnyDesk"
+  },
+  {
+    "id": "teamviewer",
+    "name": "TeamViewer",
+    "category": "Hỗ trợ",
+    "description": "Điều khiển máy từ xa",
+    "short": "TV",
+    "color": "#0E8EE9",
+    "downloadUrl": "https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe",
+    "homepage": "https://www.teamviewer.com/vi/download/windows/",
+    "wingetId": "TeamViewer.TeamViewer"
+  },
+  {
+    "id": "winrar",
+    "name": "WinRAR",
+    "category": "Tiện ích",
+    "description": "Nén, giải nén file",
+    "short": "RAR",
+    "color": "#6D28D9",
+    "homepage": "https://www.win-rar.com/download.html",
+    "wingetId": "RARLab.WinRAR"
+  },
+  {
+    "id": "7zip",
+    "name": "7-Zip",
+    "category": "Tiện ích",
+    "description": "Nén, giải nén miễn phí",
+    "short": "7z",
+    "color": "#334155",
+    "homepage": "https://www.7-zip.org/download.html",
+    "wingetId": "7zip.7zip"
+  },
+  {
+    "id": "notepadpp",
+    "name": "Notepad++",
+    "category": "Tiện ích",
+    "description": "Soạn thảo văn bản, code",
+    "short": "N++",
+    "color": "#65A30D",
+    "homepage": "https://notepad-plus-plus.org/downloads/",
+    "wingetId": "Notepad++.Notepad++"
+  },
+  {
+    "id": "vlc",
+    "name": "VLC media player",
+    "category": "Tiện ích",
+    "description": "Xem video, nghe nhạc",
+    "short": "VLC",
+    "color": "#F97316",
+    "homepage": "https://www.videolan.org/vlc/",
+    "wingetId": "VideoLAN.VLC"
+  }
+]

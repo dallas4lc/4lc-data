@@ -1,0 +1,307 @@
+{
+  "vendors": [
+    {
+      "name": "Microsoft Office",
+      "short": "MS",
+      "color": "#E8590C",
+      "software": [
+        "Word",
+        "Excel",
+        "PowerPoint",
+        "Outlook",
+        "Kích hoạt bản quyền"
+      ]
+    },
+    {
+      "name": "Adobe",
+      "short": "Ad",
+      "color": "#E03131",
+      "software": [
+        "Photoshop",
+        "Illustrator",
+        "Premiere Pro",
+        "Acrobat"
+      ]
+    },
+    {
+      "name": "Autodesk",
+      "short": "Au",
+      "color": "#0696D7",
+      "software": [
+        "AutoCAD",
+        "Revit",
+        "3ds Max"
+      ]
+    },
+    {
+      "name": "Windows",
+      "short": "W",
+      "color": "#0078D4",
+      "software": [
+        "Hệ điều hành",
+        "Mạng / Wi-Fi",
+        "Máy in",
+        "Windows Update"
+      ]
+    },
+    {
+      "name": "Phần mềm Việt",
+      "short": "VN",
+      "color": "#16A34A",
+      "software": [
+        "Zalo PC",
+        "UniKey",
+        "Misa"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "excel-protected-view",
+      "vendor": "Microsoft Office",
+      "software": "Excel",
+      "title": "Mở file báo \"file is corrupt and cannot be opened\"",
+      "symptoms": [
+        "File Excel nhận qua email, Zalo hoặc tải từ web mở lên báo hỏng",
+        "Máy khác mở cùng file đó vẫn bình thường"
+      ],
+      "causes": [
+        "Windows đánh dấu file tải từ Internet, Protected View của Excel chặn không cho mở"
+      ],
+      "steps": [
+        "Chuột phải file > Properties, tick \"Unblock\" rồi bấm OK, mở lại file",
+        "Nếu vẫn lỗi: Excel > File > Options > Trust Center > Trust Center Settings > Protected View, bỏ tick 3 mục",
+        "Vẫn không mở được: File > Open, chọn file, bấm mũi tên cạnh nút Open > Open and Repair",
+        "Sửa xong thì bật lại Protected View để giữ an toàn cho máy"
+      ],
+      "experience": "Hay gặp với file gửi qua Zalo PC. Script bên dưới gỡ chặn toàn bộ file trong thư mục nhận file của Zalo và thư mục Downloads.",
+      "tags": [
+        "corrupt",
+        "protected view",
+        "khong mo duoc file",
+        "zalo"
+      ],
+      "fixScript": "$folders = @(\"$env:USERPROFILE\\Documents\\Zalo Received Files\", \"$env:USERPROFILE\\Downloads\")\nforeach ($f in $folders) {\n  if (Test-Path $f) {\n    Get-ChildItem -Path $f -Recurse -File -ErrorAction SilentlyContinue | Unblock-File\n    Write-Output \"Đã gỡ chặn file trong: $f\"\n  }\n}"
+    },
+    {
+      "id": "printer-stuck-queue",
+      "vendor": "Windows",
+      "software": "Máy in",
+      "title": "Máy in bị kẹt lệnh in, không in được",
+      "symptoms": [
+        "Bấm in nhưng máy in không chạy",
+        "Hàng đợi in có lệnh báo Error / Deleting mãi không mất",
+        "Xoá lệnh in trong hàng đợi không được"
+      ],
+      "causes": [
+        "Dịch vụ Print Spooler bị treo",
+        "File lệnh in cũ bị hỏng trong thư mục spool"
+      ],
+      "steps": [
+        "Tắt dịch vụ Print Spooler",
+        "Xoá hết file trong C:\\Windows\\System32\\spool\\PRINTERS",
+        "Bật lại Print Spooler rồi in thử"
+      ],
+      "tags": [
+        "print spooler",
+        "hang doi in",
+        "ket lenh in"
+      ],
+      "fixScript": "Stop-Service -Name Spooler -Force\nRemove-Item -Path \"$env:SystemRoot\\System32\\spool\\PRINTERS\\*\" -Force -Recurse -ErrorAction SilentlyContinue\nStart-Service -Name Spooler\nWrite-Output 'Đã xoá hàng đợi in và khởi động lại Print Spooler.'"
+    },
+    {
+      "id": "printer-share-0x11b",
+      "vendor": "Windows",
+      "software": "Máy in",
+      "title": "Không kết nối được máy in chia sẻ, lỗi 0x0000011b",
+      "symptoms": [
+        "Thêm máy in qua mạng LAN báo lỗi 0x0000011b",
+        "Máy in chia sẻ đang dùng tự nhiên mất sau khi Windows Update"
+      ],
+      "causes": [
+        "Bản vá bảo mật của Microsoft (CVE-2021-1678) bật xác thực RPC mức cao trên máy chia sẻ"
+      ],
+      "steps": [
+        "Làm trên MÁY CHIA SẺ máy in (máy chủ), không phải máy con",
+        "Tạo khoá RpcAuthnLevelPrivacyEnabled = 0 trong HKLM\\SYSTEM\\CurrentControlSet\\Control\\Print",
+        "Khởi động lại Print Spooler, sau đó thêm lại máy in ở máy con"
+      ],
+      "experience": "Cách này hạ một lớp bảo mật của Windows. Chỉ dùng trong mạng nội bộ tin cậy.",
+      "tags": [
+        "0x0000011b",
+        "11b",
+        "chia se may in",
+        "lan"
+      ],
+      "fixScript": "New-ItemProperty -Path 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Print' -Name 'RpcAuthnLevelPrivacyEnabled' -PropertyType DWord -Value 0 -Force | Out-Null\nRestart-Service -Name Spooler -Force\nWrite-Output 'Đã đặt RpcAuthnLevelPrivacyEnabled = 0 và khởi động lại Print Spooler.'"
+    },
+    {
+      "id": "network-reset",
+      "vendor": "Windows",
+      "software": "Mạng / Wi-Fi",
+      "title": "Có Wi-Fi/LAN nhưng không vào được Internet",
+      "symptoms": [
+        "Biểu tượng mạng có dấu chấm than hoặc quả địa cầu",
+        "Máy khác cùng mạng vẫn vào được",
+        "Lỗi DNS_PROBE_FINISHED_NO_INTERNET trên Chrome"
+      ],
+      "causes": [
+        "Winsock/TCP-IP bị lỗi do phần mềm VPN, diệt virus",
+        "Bộ nhớ DNS bị sai",
+        "Proxy bị phần mềm lạ thay đổi"
+      ],
+      "steps": [
+        "Xoá cache DNS, xin lại IP",
+        "Reset Winsock và TCP/IP",
+        "Tắt proxy hệ thống",
+        "Khởi động lại máy"
+      ],
+      "tags": [
+        "mat mang",
+        "khong vao duoc mang",
+        "dns",
+        "winsock",
+        "wifi"
+      ],
+      "fixScript": "ipconfig /flushdns\nipconfig /release\nipconfig /renew\nnetsh winsock reset\nnetsh int ip reset\nnetsh winhttp reset proxy\nSet-ItemProperty -Path 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings' -Name ProxyEnable -Value 0\nWrite-Output 'Đã reset mạng. Anh khởi động lại máy để hoàn tất.'",
+      "requiresReboot": true
+    },
+    {
+      "id": "windows-update-stuck",
+      "vendor": "Windows",
+      "software": "Windows Update",
+      "title": "Windows Update bị kẹt, báo lỗi không cập nhật được",
+      "symptoms": [
+        "Windows Update đứng ở 0% hoặc một phần trăm rất lâu",
+        "Báo lỗi 0x80070002, 0x8024xxxx..."
+      ],
+      "causes": [
+        "Bộ đệm cập nhật (SoftwareDistribution) bị hỏng"
+      ],
+      "steps": [
+        "Tắt các dịch vụ wuauserv, bits, cryptsvc, msiserver",
+        "Đổi tên thư mục SoftwareDistribution và catroot2",
+        "Bật lại dịch vụ và chạy Windows Update lại"
+      ],
+      "tags": [
+        "windows update",
+        "update loi",
+        "softwaredistribution"
+      ],
+      "fixScript": "$svcs = 'wuauserv','bits','cryptsvc','msiserver'\nforeach ($s in $svcs) { Stop-Service -Name $s -Force -ErrorAction SilentlyContinue }\n$stamp = Get-Date -Format yyyyMMddHHmmss\nRename-Item \"$env:SystemRoot\\SoftwareDistribution\" \"SoftwareDistribution.bak$stamp\" -ErrorAction SilentlyContinue\nRename-Item \"$env:SystemRoot\\System32\\catroot2\" \"catroot2.bak$stamp\" -ErrorAction SilentlyContinue\nforeach ($s in $svcs) { Start-Service -Name $s -ErrorAction SilentlyContinue }\nWrite-Output 'Đã làm mới bộ đệm Windows Update. Khởi động lại máy rồi cập nhật lại.'",
+      "requiresReboot": true
+    },
+    {
+      "id": "system-file-repair",
+      "vendor": "Windows",
+      "software": "Hệ điều hành",
+      "title": "Máy chạy chập chờn, lỗi lạ, nghi hỏng file hệ thống",
+      "symptoms": [
+        "Ứng dụng Windows (Settings, Start menu) không mở được",
+        "Hay báo lỗi .dll",
+        "Màn hình xanh không rõ nguyên nhân"
+      ],
+      "causes": [
+        "File hệ thống Windows bị hỏng do tắt máy đột ngột, virus, ổ cứng lỗi"
+      ],
+      "steps": [
+        "Chạy DISM /Online /Cleanup-Image /RestoreHealth (cần Internet)",
+        "Chạy sfc /scannow",
+        "Khởi động lại máy"
+      ],
+      "experience": "Mất khoảng 15-30 phút.",
+      "tags": [
+        "sfc",
+        "dism",
+        "hong win",
+        "loi dll",
+        "man hinh xanh"
+      ],
+      "fixScript": "Write-Output 'Đang chạy DISM (có thể mất 10-20 phút)...'\nDISM /Online /Cleanup-Image /RestoreHealth\nWrite-Output 'Đang chạy SFC...'\nsfc /scannow\nWrite-Output 'Xong. Anh khởi động lại máy.'",
+      "requiresReboot": true
+    },
+    {
+      "id": "office-repair",
+      "vendor": "Microsoft Office",
+      "software": "Word",
+      "title": "Office (Word, Excel, Outlook) bị treo, mở không lên",
+      "symptoms": [
+        "Word/Excel mở lên rồi tắt",
+        "Báo 'Something went wrong'",
+        "Outlook đứng ở màn hình Loading profile"
+      ],
+      "causes": [
+        "File cài đặt Office bị hỏng",
+        "Add-in lỗi"
+      ],
+      "steps": [
+        "Thử mở ở chế độ an toàn: giữ Ctrl khi mở, hoặc chạy winword /safe",
+        "Nếu safe mode chạy được: tắt bớt Add-in trong File > Options > Add-ins",
+        "Nếu vẫn lỗi: chạy Quick Repair cho Office (script bên dưới)",
+        "Quick Repair không được thì dùng Online Repair trong Control Panel > Programs"
+      ],
+      "tags": [
+        "office",
+        "word",
+        "excel",
+        "outlook",
+        "repair",
+        "treo"
+      ],
+      "fixScript": "$c2r = \"$env:CommonProgramFiles\\microsoft shared\\ClickToRun\\OfficeClickToRun.exe\"\nif (-not (Test-Path $c2r)) { Write-Output 'Không tìm thấy Office Click-to-Run trên máy này.'; exit 1 }\n$cfg = Get-ItemProperty 'HKLM:\\SOFTWARE\\Microsoft\\Office\\ClickToRun\\Configuration'\n$platform = $cfg.Platform\n$culture = ($cfg.ClientCulture, 'en-us' | Where-Object { $_ } | Select-Object -First 1)\nWrite-Output \"Chạy Quick Repair ($platform, $culture)...\"\nStart-Process $c2r -ArgumentList \"scenario=Repair platform=$platform culture=$culture RepairType=QuickRepair forceappshutdown=True DisplayLevel=False\" -Wait\nWrite-Output 'Đã chạy Quick Repair xong.'"
+    },
+    {
+      "id": "unikey-not-typing",
+      "vendor": "Phần mềm Việt",
+      "software": "UniKey",
+      "title": "UniKey bật nhưng không gõ được tiếng Việt",
+      "symptoms": [
+        "Gõ ra chữ không dấu hoặc lộn xộn",
+        "Gõ được ở Notepad nhưng không gõ được trong một số phần mềm"
+      ],
+      "causes": [
+        "Phần mềm đang chạy quyền Administrator còn UniKey thì không",
+        "Sai bảng mã hoặc kiểu gõ",
+        "Xung đột với bộ gõ khác (EVKey, bộ gõ tiếng Việt của Windows)"
+      ],
+      "steps": [
+        "Chuột phải UniKey > Run as administrator",
+        "Bảng mã: Unicode, Kiểu gõ: Telex (hoặc VNI theo thói quen người dùng)",
+        "Tắt các bộ gõ khác trong khay hệ thống",
+        "Trong Settings > Time & Language > Language: xoá bàn phím Vietnamese của Windows nếu có"
+      ],
+      "tags": [
+        "unikey",
+        "go tieng viet",
+        "khong go duoc dau",
+        "evkey"
+      ]
+    },
+    {
+      "id": "disk-full-temp",
+      "vendor": "Windows",
+      "software": "Hệ điều hành",
+      "title": "Ổ C đầy, máy chậm",
+      "symptoms": [
+        "Ổ C báo đỏ trong This PC",
+        "Máy chậm, không cài thêm được phần mềm"
+      ],
+      "causes": [
+        "File tạm, bộ đệm cập nhật tích tụ lâu ngày"
+      ],
+      "steps": [
+        "Xoá file tạm của người dùng và của Windows",
+        "Dọn Thùng rác",
+        "Chạy Disk Cleanup (cleanmgr) chọn 'Clean up system files' nếu cần dọn thêm"
+      ],
+      "tags": [
+        "day o c",
+        "o cung day",
+        "temp",
+        "may cham",
+        "don rac"
+      ],
+      "fixScript": "$before = (Get-PSDrive C).Free\nRemove-Item \"$env:TEMP\\*\" -Recurse -Force -ErrorAction SilentlyContinue\nRemove-Item \"$env:SystemRoot\\Temp\\*\" -Recurse -Force -ErrorAction SilentlyContinue\nClear-RecycleBin -Force -ErrorAction SilentlyContinue\n$after = (Get-PSDrive C).Free\nWrite-Output (\"Đã giải phóng {0:N1} GB.\" -f (($after - $before) / 1GB))"
+    }
+  ]
+}
