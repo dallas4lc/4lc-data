@@ -1,11 +1,12 @@
 # Dữ liệu 4LC
 
 Dữ liệu dùng chung cho app **Four-leaf Clover IT Support** (thuộc GitHub Project *Tool IT Support 4LC*).
-Mỗi lần mở, app tải 2 file này về, nên sửa ở đây là mọi máy đang dùng app đều nhận.
+Mỗi lần mở, app tải các file này về, nên sửa ở đây là mọi máy đang dùng app đều nhận.
 
 | File | Nội dung |
 |---|---|
 | `data/catalog.json` | Danh sách phần mềm của mục **Download** |
+| `data/groups.json` | Thứ tự các nhóm phần mềm của **Download** (sửa bằng nút **Quản lý nhóm** trong app) |
 | `data/kb.json` | Kho kinh nghiệm sửa lỗi của mục **4LC** (danh mục hãng › phần mềm › lỗi) |
 
 Cách sửa dễ nhất: bật **Chế độ Admin** trong app rồi thêm/sửa trực tiếp, bấm Lưu là app tự cập nhật file ở đây.
@@ -26,6 +27,14 @@ Sửa tay trên GitHub cũng được, nhưng phải giữ đúng định dạng
   "wingetId": "Google.Chrome",     // có thì hiện nút Cài tự động
   "popular": true                  // hiện ở Phần mềm hay dùng
 }
+```
+
+## groups.json
+
+Danh sách tên nhóm theo thứ tự hiện trong app. Nhóm có phần mềm mà chưa có trong file này sẽ xếp cuối.
+
+```json
+["Trình duyệt", "Văn phòng", "Tiếng Việt", "Liên lạc", "Hỗ trợ", "Tiện ích"]
 ```
 
 ## kb.json
