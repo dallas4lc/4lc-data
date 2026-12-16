@@ -24,7 +24,9 @@ Sửa tay trên GitHub cũng được, nhưng phải giữ đúng định dạng
   "color": "#1A73E8",              // màu ô icon
   "downloadUrl": "https://...",    // link tải, nên là link bản mới nhất
   "homepage": "https://...",       // trang chủ / trang tải
-  "wingetId": "Google.Chrome",     // có thì hiện nút Cài tự động
+  "wingetId": "Google.Chrome",     // có thì hiện nút Cài tự động (mã Microsoft Store như 9NKSQGP7F2NH cũng được)
+  "silentUrl": "https://...",      // bộ cài im lặng dự phòng (.exe/.msi), hoặc "github:chủ/repo/mẫu-*.msi"
+  "silentArgs": "/S",              // tham số cài im lặng cho file .exe
   "popular": true                  // hiện ở Phần mềm hay dùng
 }
 ```

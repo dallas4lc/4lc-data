@@ -9,6 +9,7 @@
     "downloadUrl": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
     "homepage": "https://www.google.com/chrome/",
     "wingetId": "Google.Chrome",
+    "silentUrl": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
     "popular": true
   },
   {
@@ -32,6 +33,8 @@
     "downloadUrl": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=vi",
     "homepage": "https://www.mozilla.org/vi/firefox/",
     "wingetId": "Mozilla.Firefox",
+    "silentUrl": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=vi",
+    "silentArgs": "/S",
     "popular": false
   },
   {
@@ -76,6 +79,7 @@
     "short": "WA",
     "color": "#25D366",
     "homepage": "https://www.whatsapp.com/download",
+    "wingetId": "9NKSQGP7F2NH",
     "popular": false
   },
   {
@@ -187,6 +191,7 @@
     "short": "UK",
     "color": "#BE185D",
     "homepage": "https://www.unikey.org/download.html",
+    "wingetId": "UniKey.UniKey",
     "popular": true
   },
   {
@@ -243,6 +248,8 @@
     "downloadUrl": "https://download.anydesk.com/AnyDesk.exe",
     "homepage": "https://anydesk.com/vi/downloads/windows",
     "wingetId": "AnyDesk.AnyDesk",
+    "silentUrl": "https://download.anydesk.com/AnyDesk.exe",
+    "silentArgs": "--install \"C:\\Program Files (x86)\\AnyDesk\" --start-with-win --create-shortcuts --create-desktop-icon --silent",
     "popular": false
   },
   {
@@ -255,6 +262,8 @@
     "downloadUrl": "https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe",
     "homepage": "https://www.teamviewer.com/vi/download/windows/",
     "wingetId": "TeamViewer.TeamViewer",
+    "silentUrl": "https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe",
+    "silentArgs": "/S",
     "popular": false
   },
   {
@@ -266,6 +275,7 @@
     "color": "#024EFF",
     "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/latest",
     "homepage": "https://rustdesk.com/",
+    "silentUrl": "github:rustdesk/rustdesk/rustdesk-*-x86_64.msi",
     "popular": false
   },
   {
