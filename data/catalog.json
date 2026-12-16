@@ -450,6 +450,150 @@
     "popular": false
   },
   {
+    "id": "autodesk-account",
+    "name": "Autodesk (tải bộ phần mềm)",
+    "category": "Engineering",
+    "description": "Trang tải AutoCAD, Revit, 3ds Max... bằng tài khoản Autodesk",
+    "short": "Ad",
+    "color": "#0696D7",
+    "homepage": "https://manage.autodesk.com/products",
+    "popular": false
+  },
+  {
+    "id": "autodesk-viewer",
+    "name": "Autodesk Viewer",
+    "category": "Engineering",
+    "description": "Xem file DWG, RVT, IFC... trên web, không cần cài",
+    "short": "AV",
+    "color": "#0696D7",
+    "homepage": "https://viewer.autodesk.com/",
+    "popular": false
+  },
+  {
+    "id": "dwg-trueview",
+    "name": "DWG TrueView 2027",
+    "category": "Engineering",
+    "description": "Xem, in, chuyển phiên bản file DWG miễn phí",
+    "short": "TV",
+    "color": "#C8102E",
+    "homepage": "https://www.autodesk.com/viewers",
+    "wingetId": "Autodesk.DWGTrueView.2027",
+    "popular": false
+  },
+  {
+    "id": "matlab",
+    "name": "MATLAB",
+    "category": "Engineering",
+    "description": "Tính toán, lập trình kỹ thuật (cần tài khoản MathWorks)",
+    "short": "ML",
+    "color": "#E16737",
+    "homepage": "https://www.mathworks.com/downloads/",
+    "popular": false
+  },
+  {
+    "id": "bluebeam-revu",
+    "name": "Bluebeam Revu 21",
+    "category": "Engineering",
+    "description": "Xem, ghi chú, bóc khối lượng bản vẽ PDF",
+    "short": "Bb",
+    "color": "#0A5CA8",
+    "homepage": "https://www.bluebeam.com/download/",
+    "wingetId": "Bluebeam.Revu.21",
+    "popular": false
+  },
+  {
+    "id": "etap",
+    "name": "ETAP",
+    "category": "Engineering",
+    "description": "Phân tích, thiết kế hệ thống điện (bản quyền)",
+    "short": "ET",
+    "color": "#00508F",
+    "homepage": "https://etap.com/",
+    "popular": false
+  },
+  {
+    "id": "relux",
+    "name": "ReluxDesktop",
+    "category": "Engineering",
+    "description": "Tính toán chiếu sáng miễn phí",
+    "short": "Rx",
+    "color": "#F59E0B",
+    "homepage": "https://relux.com/en/relux-desktop.html",
+    "wingetId": "Relux.ReluxDesktop",
+    "popular": false
+  },
+  {
+    "id": "d5-render",
+    "name": "D5 Render",
+    "category": "Engineering",
+    "description": "Render kiến trúc thời gian thực",
+    "short": "D5",
+    "color": "#111827",
+    "homepage": "https://www.d5render.com/download",
+    "popular": false
+  },
+  {
+    "id": "vray",
+    "name": "V-Ray",
+    "category": "Engineering",
+    "description": "Render cho 3ds Max, SketchUp, Revit, Rhino",
+    "short": "VR",
+    "color": "#1C1C1C",
+    "homepage": "https://www.chaos.com/vray",
+    "popular": false
+  },
+  {
+    "id": "lumion",
+    "name": "Lumion",
+    "category": "Engineering",
+    "description": "Render, diễn họa kiến trúc",
+    "short": "Lu",
+    "color": "#00A3E0",
+    "homepage": "https://lumion.com/",
+    "popular": false
+  },
+  {
+    "id": "enscape",
+    "name": "Enscape",
+    "category": "Engineering",
+    "description": "Render thời gian thực cho Revit, SketchUp, Rhino",
+    "short": "En",
+    "color": "#C71F3D",
+    "homepage": "https://www.chaos.com/enscape",
+    "popular": false
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "category": "Engineering",
+    "description": "Dựng hình 3D, render, miễn phí mã nguồn mở",
+    "short": "Bl",
+    "color": "#EA7600",
+    "homepage": "https://www.blender.org/download/",
+    "wingetId": "BlenderFoundation.Blender",
+    "popular": false
+  },
+  {
+    "id": "etabs",
+    "name": "ETABS",
+    "category": "Engineering",
+    "description": "Phân tích, thiết kế kết cấu nhà cao tầng (CSI)",
+    "short": "EB",
+    "color": "#00539B",
+    "homepage": "https://www.csiamerica.com/products/etabs",
+    "popular": false
+  },
+  {
+    "id": "sap2000",
+    "name": "SAP2000",
+    "category": "Engineering",
+    "description": "Phân tích, thiết kế kết cấu (CSI)",
+    "short": "SP",
+    "color": "#00539B",
+    "homepage": "https://www.csiamerica.com/products/sap2000",
+    "popular": false
+  },
+  {
     "id": "vlc",
     "name": "VLC media player",
     "category": "Tools",
