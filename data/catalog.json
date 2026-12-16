@@ -152,7 +152,7 @@
   {
     "id": "m365",
     "name": "Microsoft 365",
-    "category": "Social & Messaging",
+    "category": "Office",
     "description": "Word, Excel, PowerPoint, Outlook",
     "short": "M365",
     "color": "#D83B01",
@@ -164,7 +164,7 @@
   {
     "id": "foxit",
     "name": "Foxit PDF Reader",
-    "category": "Social & Messaging",
+    "category": "Office",
     "description": "Đọc, ký file PDF",
     "short": "PDF",
     "color": "#EA580C",
@@ -175,7 +175,7 @@
   {
     "id": "acrobat",
     "name": "Adobe Acrobat Reader",
-    "category": "Social & Messaging",
+    "category": "Office",
     "description": "Đọc file PDF của Adobe",
     "short": "Ac",
     "color": "#C81E1E",
@@ -343,7 +343,7 @@
   {
     "id": "winrar",
     "name": "WinRAR",
-    "category": "Engineering",
+    "category": "Office",
     "description": "Nén, giải nén file",
     "short": "RAR",
     "color": "#6D28D9",
@@ -354,7 +354,7 @@
   {
     "id": "7zip",
     "name": "7-Zip",
-    "category": "Engineering",
+    "category": "Office",
     "description": "Nén, giải nén miễn phí",
     "short": "7z",
     "color": "#334155",
@@ -376,7 +376,7 @@
   {
     "id": "vlc",
     "name": "VLC media player",
-    "category": "Engineering",
+    "category": "Tools",
     "description": "Xem video, nghe nhạc",
     "short": "VLC",
     "color": "#F97316",
