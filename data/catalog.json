@@ -363,6 +363,82 @@
     "popular": false
   },
   {
+    "id": "adobe-cc",
+    "name": "Adobe Creative Cloud",
+    "category": "Design",
+    "description": "Cài và quản lý Photoshop, Illustrator, Premiere...",
+    "short": "Cc",
+    "color": "#DA1F26",
+    "homepage": "https://www.adobe.com/creativecloud/desktop-app.html",
+    "wingetId": "Adobe.CreativeCloud",
+    "popular": false
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "Design",
+    "description": "Thiết kế ảnh, slide, poster",
+    "short": "Cv",
+    "color": "#00C4CC",
+    "homepage": "https://www.canva.com/download/windows/",
+    "wingetId": "Canva.Canva",
+    "popular": false
+  },
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "category": "Design",
+    "description": "Dựng video nhanh, video ngắn",
+    "short": "CC",
+    "color": "#111827",
+    "homepage": "https://www.capcut.com/tools/desktop-video-editor",
+    "wingetId": "ByteDance.CapCut",
+    "popular": false
+  },
+  {
+    "id": "filmora",
+    "name": "Wondershare Filmora",
+    "category": "Design",
+    "description": "Dựng video dễ dùng",
+    "short": "Fm",
+    "color": "#07D3A3",
+    "homepage": "https://filmora.wondershare.com/",
+    "wingetId": "Wondershare.Filmora",
+    "popular": false
+  },
+  {
+    "id": "camtasia",
+    "name": "Camtasia",
+    "category": "Design",
+    "description": "Quay màn hình và dựng video hướng dẫn",
+    "short": "Ct",
+    "color": "#16A34A",
+    "homepage": "https://www.techsmith.com/camtasia/",
+    "wingetId": "TechSmith.Camtasia",
+    "popular": false
+  },
+  {
+    "id": "davinci-resolve",
+    "name": "DaVinci Resolve",
+    "category": "Design",
+    "description": "Dựng video, chỉnh màu chuyên nghiệp",
+    "short": "DR",
+    "color": "#1F2937",
+    "homepage": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "popular": false
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "Design",
+    "description": "Thiết kế giao diện, làm việc nhóm",
+    "short": "Fg",
+    "color": "#A259FF",
+    "homepage": "https://www.figma.com/downloads/",
+    "wingetId": "Figma.Figma",
+    "popular": false
+  },
+  {
     "id": "notepadpp",
     "name": "Notepad++",
     "category": "Engineering",
