@@ -225,7 +225,7 @@
   {
     "id": "ultraviewer",
     "name": "UltraViewer",
-    "category": "Office",
+    "category": "Remote",
     "description": "Điều khiển máy từ xa",
     "short": "UV",
     "color": "#0284C7",
@@ -236,7 +236,7 @@
   {
     "id": "anydesk",
     "name": "AnyDesk",
-    "category": "Office",
+    "category": "Remote",
     "description": "Điều khiển máy từ xa",
     "short": "AD",
     "color": "#DC2626",
@@ -248,13 +248,35 @@
   {
     "id": "teamviewer",
     "name": "TeamViewer",
-    "category": "Office",
+    "category": "Remote",
     "description": "Điều khiển máy từ xa",
     "short": "TV",
     "color": "#0E8EE9",
     "downloadUrl": "https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe",
     "homepage": "https://www.teamviewer.com/vi/download/windows/",
     "wingetId": "TeamViewer.TeamViewer",
+    "popular": false
+  },
+  {
+    "id": "rustdesk",
+    "name": "RustDesk",
+    "category": "Remote",
+    "description": "Điều khiển máy từ xa, mã nguồn mở",
+    "short": "RD",
+    "color": "#024EFF",
+    "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/latest",
+    "homepage": "https://rustdesk.com/",
+    "popular": false
+  },
+  {
+    "id": "chrome-remote-desktop",
+    "name": "Chrome Remote Desktop",
+    "category": "Remote",
+    "description": "Điều khiển máy từ xa qua tài khoản Google",
+    "short": "CRD",
+    "color": "#1A73E8",
+    "homepage": "https://remotedesktop.google.com/access",
+    "wingetId": "Google.ChromeRemoteDesktopHost",
     "popular": false
   },
   {
