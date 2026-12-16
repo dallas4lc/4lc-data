@@ -1,5 +1,59 @@
 [
   {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "category": "A.I",
+    "description": "Trợ lý AI của OpenAI, bản cho máy tính",
+    "short": "GPT",
+    "color": "#10A37F",
+    "homepage": "https://chatgpt.com/download",
+    "wingetId": "OpenAI.ChatGPT",
+    "popular": false
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "A.I",
+    "description": "Trợ lý AI của Anthropic, bản cho máy tính",
+    "short": "Cl",
+    "color": "#D97757",
+    "homepage": "https://claude.ai/download",
+    "wingetId": "Anthropic.Claude",
+    "popular": false
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "category": "A.I",
+    "description": "Trợ lý AI của Google, bản cho máy tính",
+    "short": "Ge",
+    "color": "#4285F4",
+    "homepage": "https://gemini.google/desktop/",
+    "wingetId": "Google.GeminiDesktop",
+    "popular": false
+  },
+  {
+    "id": "grok",
+    "name": "Grok",
+    "category": "A.I",
+    "description": "Trợ lý AI của xAI (dùng trên web)",
+    "short": "Gk",
+    "color": "#111111",
+    "homepage": "https://grok.com/",
+    "popular": false
+  },
+  {
+    "id": "antigravity",
+    "name": "Google Antigravity",
+    "category": "A.I",
+    "description": "Nền tảng lập trình bằng AI agent của Google",
+    "short": "AG",
+    "color": "#1A73E8",
+    "homepage": "https://antigravity.google/download",
+    "wingetId": "Google.Antigravity",
+    "popular": false
+  },
+  {
     "id": "chrome",
     "name": "Google Chrome",
     "category": "Browsers",
