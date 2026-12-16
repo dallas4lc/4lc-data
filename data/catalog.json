@@ -280,6 +280,57 @@
     "popular": false
   },
   {
+    "id": "avira-free",
+    "name": "Avira Free Security",
+    "category": "Antivirus",
+    "description": "Diệt virus miễn phí",
+    "short": "Av",
+    "color": "#E3000F",
+    "homepage": "https://www.avira.com/en/free-antivirus-windows",
+    "popular": false
+  },
+  {
+    "id": "kaspersky-free",
+    "name": "Kaspersky Free",
+    "category": "Antivirus",
+    "description": "Diệt virus miễn phí (bản giới hạn của Kaspersky)",
+    "short": "Ka",
+    "color": "#00A88E",
+    "homepage": "https://www.kaspersky.com/downloads/free-antivirus",
+    "popular": false
+  },
+  {
+    "id": "bitdefender-free",
+    "name": "Bitdefender Antivirus Free",
+    "category": "Antivirus",
+    "description": "Diệt virus miễn phí, nhẹ máy",
+    "short": "Bd",
+    "color": "#ED1C24",
+    "homepage": "https://bitdefender.com/pages/consumer/en/new/av-free",
+    "wingetId": "Bitdefender.Bitdefender",
+    "popular": false
+  },
+  {
+    "id": "norton-360",
+    "name": "Norton 360",
+    "category": "Antivirus",
+    "description": "Bảo mật toàn diện, dùng thử 14 ngày",
+    "short": "N",
+    "color": "#FFC700",
+    "homepage": "https://us.norton.com/downloads-trial-norton-360",
+    "popular": false
+  },
+  {
+    "id": "mcafee",
+    "name": "McAfee Total Protection",
+    "category": "Antivirus",
+    "description": "Bảo mật toàn diện, dùng thử 30 ngày",
+    "short": "Mc",
+    "color": "#C01818",
+    "homepage": "https://www.mcafee.com/en-us/antivirus/free.html",
+    "popular": false
+  },
+  {
     "id": "winrar",
     "name": "WinRAR",
     "category": "Engineering",
